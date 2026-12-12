@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>SH TOUR BD | Official Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090909;
+  color: white;
+}
+
+header {
+  background: #111;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  color: #ff3030;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 13px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg,#280707,#090909,#240900);
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #ff3333;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ed2929;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: #c41414;
+}
+
+section {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 28px;
+  color: #ff3939;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.card {
+  background: #151515;
+  border: 1px solid #333;
+  padding: 28px 18px;
+  border-radius: 12px;
+}
+
+.card h3 {
+  color: #ff4141;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+.download {
+  background: linear-gradient(135deg,#260707,#101010);
+}
+
+footer {
+  background: #111;
+  padding: 25px;
+  text-align: center;
+  color: #999;
+  border-top: 1px solid #333;
+}
+
+footer strong {
+  color: #ff3333;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 7px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SH TOUR BD</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>SH TOUR BD</h1>
+  <p>
+    Welcome to the Official SH TOUR BD Website.<br>
+    Your Gaming Community Starts Here!
+  </p>
+  <a href="#download" class="btn">Download App</a>
+  <a href="#about" class="btn">Explore More</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">ABOUT US</h2>
+  <div class="card">
+    <h3>Welcome to SH TOUR BD</h3>
+    <p>
+      SH TOUR BD is a gaming platform designed
+      for players and esports enthusiasts.
+      Explore our platform and stay connected
+      with our gaming community.
+    </p>
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">OUR FEATURES</h2>
+  <div class="cards">
+
+    <div class="card">
+      <h3>🎮 Gaming</h3>
+      <p>Explore our gaming platform.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏆 Tournaments</h3>
+      <p>Stay updated with tournament information.</p>
+    </div>
+
+    <div class="card">
+      <h3>👥 Community</h3>
+      <p>Connect with the SH TOUR BD community.</p>
+    </div>
+
+    <div class="card">
+      <h3>📱 Easy Access</h3>
+      <p>Access our platform from your mobile device.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="download" id="download">
+  <h2 class="section-title">DOWNLOAD OUR APP</h2>
+  <p style="color:#ccc;margin-bottom:20px;">
+    Get the SH TOUR BD app on your Android device.
+  </p>
+  <a href="#" class="btn">Download APK</a>
+  <p style="color:#888;margin-top:15px;font-size:13px;">
+    Official APK link will be added soon.
+  </p>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">CONTACT US</h2>
+  <p style="color:#bbb;">
+    Stay connected with SH TOUR BD.
+  </p>
+  <a href="#" class="btn">Contact Us</a>
+</section>
+
+<footer>
+  <p>© 2026 <strong>SH TOUR BD</strong></p>
+  <p>All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
